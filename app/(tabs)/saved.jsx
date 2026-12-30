@@ -366,11 +366,13 @@ export default function SavedScreen() {
           />
         )}
       </View>
+      <Text style={styles.attribution}>Data used in this product or service is provided with the permission of Metrolinx. Transit Scanner is an independent app and is not affiliated with Metrolinx or GO Transit.</Text>
     </SafeAreaView>
   );
 }
 
 const styles = StyleSheet.create({
+  attribution: { fontSize: 10, lineHeight: 14, color: '#8e8e93', textAlign: 'center', paddingHorizontal: 12, paddingTop: 6, paddingBottom: 8 },
   screen: {
     flex: 1,
     backgroundColor: '#f2f2f7',

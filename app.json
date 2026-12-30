@@ -3,7 +3,7 @@
     "name": "Transit Scanner",
     "slug": "TrackTransit",
     "scheme": "transitscanner",
-    "version": "1.2",
+    "version": "1.3",
     "runtimeVersion": {
       "policy": "appVersion"
     },
